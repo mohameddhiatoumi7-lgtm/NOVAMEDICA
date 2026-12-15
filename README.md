@@ -1,8 +1,8 @@
-# Doxaria – Système d'aide à la gestion des données médicales
+# NovaMedica – Plateforme d'aide à la gestion des ordonnances
 
-**Doxaria** est un outil d'aide médicale basé sur l'IA. Il automatise l'extraction des noms de médicaments et des posologies à partir d'images d'ordonnances (texte imprimé et manuscrit), recommande des traitements personnalisés et propose des alternatives thérapeutiques.
+**NovaMedica** est une plateforme d'aide médicale basée sur l'IA. Elle automatise l'extraction des noms de médicaments et des posologies à partir d'images d'ordonnances (texte imprimé et manuscrit), recommande des traitements personnalisés et propose des alternatives thérapeutiques.
 
-Ce projet a été réalisé dans le cadre du programme **Data Science** de l'**Esprit School of Engineering**, en collaboration avec l'entreprise **Doxaria**, spécialisée dans le traitement de documents manuscrits par l'IA.
+Ce projet a été réalisé dans le cadre du programme **Data Science** de l'**Esprit School of Engineering**, en collaboration avec la startup **Doxaria**, spécialisée dans le traitement de documents manuscrits par l'IA. Doxaria a fourni la base de données d'ordonnances utilisée pour l'entraînement et les tests.
 
 ## Objectifs
 
@@ -78,13 +78,13 @@ Pages principales : connexion et inscription, tableau de bord, ordonnances, méd
 ## Perspectives
 
 - Intégrer les modèles dans une application interactive prête pour la production.
-- Tester l'outil auprès de professionnels de santé pour valider son efficacité en conditions réelles.
+- Tester la plateforme auprès de professionnels de santé pour valider son efficacité en conditions réelles.
 - Enrichir et diversifier les jeux de données pour améliorer la généralisation.
 
-## Équipe
+## Équipe et partenaires
 
 - Projet réalisé dans le cadre du programme Data Science, Esprit School of Engineering.
-- Collaboration avec Doxaria.
+- Données d'ordonnances fournies par la startup Doxaria.
 
 ## Licence
 
@@ -92,4 +92,4 @@ Ce projet est distribué sous licence **Apache License 2.0**. Voir le fichier [L
 
 ## Avertissement
 
-Doxaria est un prototype de recherche. Ses résultats ne remplacent pas l'avis d'un professionnel de santé.
+NovaMedica est un prototype de recherche. Ses résultats ne remplacent pas l'avis d'un professionnel de santé.
