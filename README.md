@@ -1,4 +1,4 @@
-# NovaMedica – Plateforme d'aide à la gestion des ordonnances
+# NovaMedica – Plateforme d'aide à la gestion des données médicales
 
 **NovaMedica** est une plateforme d'aide médicale basée sur l'IA. Elle automatise l'extraction des noms de médicaments et des posologies à partir d'images d'ordonnances (texte imprimé et manuscrit), recommande des traitements personnalisés et propose des alternatives thérapeutiques.
 
